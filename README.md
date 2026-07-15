@@ -41,6 +41,8 @@ My work combines modern web technologies with  performance optimization.
   <img src="https://img.shields.io/badge/JavaScript-49301F?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-5C3924?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-6B442B?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-7A5134?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4" alt="Tailwind CSS"/>
+</p>
 </p>
 
 ### ⚙️ Backend
